@@ -2,6 +2,8 @@ import { useEffect, useRef } from "react";
 import { gsap } from "@/libs/gsap";
 import styles from './HeroSection.module.scss';
 import ImageTrailEffect from "@/components/HomePage/ImageTrail";
+import CanvasAnimation from "@/components/Canvas/canvas";
+import { div } from "framer-motion/client";
 
 export default function HeroSection() {
     const marqueeRef = useRef<HTMLDivElement | null>(null);
@@ -31,20 +33,23 @@ export default function HeroSection() {
     }, []);
 
     return (
-        <section className={styles.hero}>
-            <ImageTrailEffect />
-            <div className={styles.marquee} ref={marqueeRef}>
-                <div className={styles.content} ref={marqueeTextRef}>
-                    &nbsp; SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
-                    SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
-                    SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
-                    SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
-                    SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
+        <div className="relative">
+            <CanvasAnimation/>
+            <section className={`${styles.hero}`}>
+                <ImageTrailEffect />
+                <div className={styles.marquee} ref={marqueeRef}>
+                    <div className={styles.content} ref={marqueeTextRef}>
+                        &nbsp; SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
+                        SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
+                        SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
+                        SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
+                        SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
+                    </div>
                 </div>
-            </div>
-            <h5 className={styles.tagline}>
-                Front End developer specializing in AI solutions
-            </h5>
-        </section>
+                <h5 className={styles.tagline}>
+                    Front End developer specializing in AI solutions
+                </h5>
+            </section>
+        </div>
     );
 }

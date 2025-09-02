@@ -8,7 +8,7 @@ export default function AboutPage() {
     return (
         <>
             <Head>
-                <title>Vladyslav | About</title>
+                <title>SuonTy | About</title>
             </Head>
             <AboutHeroSection />
             <AboutDetailsSection />

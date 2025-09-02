@@ -8,15 +8,15 @@ import Head from "next/head";
 export default function HomePage() {
 
     return (
-        <>
+        <div className="relative bg-primary/60 z-10 w-full">
             <Head>
-                <title>Vladyslav | Home</title>
+                <title>Suon Ty | Home</title>
             </Head>
             <HeroSection />
             <AboutSection />
             <ProjectSection />
             <ServiceSection />
             <BookCallSection />
-        </>
+        </div>
     );
 }

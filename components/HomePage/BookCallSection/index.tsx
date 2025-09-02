@@ -47,8 +47,8 @@ export default function BookCallSection() {
     }, []);
 
     return (
-        <>
-            <section className={styles.BookCall}>
+        <div className='relative'>
+            <section className={styles.BookCall} >
                 <div className={styles.container}>
                     <div ref={taglineRef}>
                         <Tag text="Contact" />
@@ -64,6 +64,6 @@ export default function BookCallSection() {
                     </div>
                 </div>
             </section>
-        </>
+        </div>
     )
 }

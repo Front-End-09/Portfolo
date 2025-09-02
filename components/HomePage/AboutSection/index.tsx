@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import CanvasAnimation from "@/components/Canvas/canvas";
 import { gsap } from "@/libs/gsap";
 import styles from "./AboutSection.module.scss";
 import Button from "@/components/Button";
@@ -71,10 +72,14 @@ export default function AboutSection() {
                 <div ref={taglineRef}>
                     <Tag text="About" />
                 </div>
-                <h2 className={styles.aboutText} ref={aboutTextRef}>
-                    I &apos;m a Frontend Developer with expertise in building modern, responsive, and user-friendly web applications. I specialize in creating efficient, scalable interfaces that deliver seamless user experiences, leveraging the latest frontend frameworks and tools to bring designs to life for real-world applications.
-                </h2>
-                <div className={styles.btnSpace} ref={btnWrapperRef}>
+                <div className="relative bg-amber-50">
+                    <h2 className={styles.aboutText} ref={aboutTextRef}>
+                        I &apos;m a Frontend Developer with expertise in building modern, responsive, and user-friendly web applications. I specialize in creating efficient, scalable interfaces that deliver seamless user experiences, leveraging the latest frontend frameworks and tools to bring designs to life for real-world applications.
+                    </h2>
+                    <CanvasAnimation/>
+                </div>
+
+                <div className={`${styles.btnSpace}`} ref={btnWrapperRef}>
                     <Button text="More About Me" href="/about" />
                 </div>
             </div>

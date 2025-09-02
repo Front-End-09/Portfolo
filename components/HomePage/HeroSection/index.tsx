@@ -35,15 +35,15 @@ export default function HeroSection() {
             <ImageTrailEffect />
             <div className={styles.marquee} ref={marqueeRef}>
                 <div className={styles.content} ref={marqueeTextRef}>
-                    &nbsp; Vladyslav Horobtsov - Vladyslav Horobtsov - Vladyslav Horobtsov - Vladyslav Horobtsov -
-                    Vladyslav Horobtsov - Vladyslav Horobtsov - Vladyslav Horobtsov - Vladyslav Horobtsov -
-                    Vladyslav Horobtsov - Vladyslav Horobtsov - Vladyslav Horobtsov - Vladyslav Horobtsov -
-                    Vladyslav Horobtsov - Vladyslav Horobtsov - Vladyslav Horobtsov - Vladyslav Horobtsov -
-                    Vladyslav Horobtsov - Vladyslav Horobtsov - Vladyslav Horobtsov - Vladyslav Horobtsov -
+                    &nbsp; SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
+                    SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
+                    SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
+                    SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
+                    SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy - SuonTy TiiTuy -
                 </div>
             </div>
             <h5 className={styles.tagline}>
-                Python backend developer specializing in AI solutions
+                Front End developer specializing in AI solutions
             </h5>
         </section>
     );

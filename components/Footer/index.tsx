@@ -13,8 +13,8 @@ const navigationLinks = [
 
 // Social links
 const socialLinks = [
-    { text: 'Telegram', href: 'https://t.me/metimol' },
-    { text: 'GitHub', href: 'https://github.com/metimol' },
+    { text: 'Telegram', href: 'https://t.me/suonty' },
+    { text: 'Facebook', href: 'https://www.facebook.com/share/1B7adaNNZ7/?mibextid=wwXIfr' },
 ].map(({ text, href }) => (
     <Link key={text} href={href} target="_blank" rel="noopener noreferrer">{text}</Link>
 ));
@@ -25,8 +25,8 @@ const Footer: React.FC = () => {
             <div className={styles.container}>
                 <div className={styles.wrapper}>
                     <div className={styles.col}>
-                        <p>Backend Developer</p>
-                        <Link href='mailto:metimol2005@gmail.com'>metimol2005@gmail.com</Link>
+                        <p>Front End Developer</p>
+                        <Link href='mailto:suontii2023@gmail.com'>suontii2023@gmail.com</Link>
                     </div>
                     <div className={styles.linksCol}>
                         {navigationLinks}
@@ -42,7 +42,7 @@ const Footer: React.FC = () => {
                     </div>
                 </div>
             </div>
-            <h2 className={styles.bigText}>Vladyslav Horobtsov</h2>
+            <h2 className={styles.bigText}>SUON TY</h2>
         </footer>
     );
 };

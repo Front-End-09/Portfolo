@@ -1,4 +1,4 @@
-# 🚀 Vladyslav's Portfolio
+# 🚀 Suon Ty
 
 Welcome to my professional portfolio website built with Next.js! This project showcases my skills, services, and professional projects in a modern, interactive interface with smooth animations and responsive design. 😊
 
@@ -142,4 +142,4 @@ This project is available for personal use and can serve as inspiration for your
 
 ---
 
-Built with ❤️ by Metimol
+Built with ❤️ by SuonTy

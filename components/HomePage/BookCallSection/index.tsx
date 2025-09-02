@@ -60,7 +60,7 @@ export default function BookCallSection() {
                         {splitText("Have a question or ready to start working together? Reach out to me directly via Telegram for a quick response.")}
                     </p>
                     <div className={styles.btnSpace} ref={btnWrapperRef}>
-                        <Button text="Message on Telegram" href="https://t.me/metimol" targetBlank={true} />
+                        <Button text="Message on Telegram" href="https://t.me/suonty" targetBlank={true} />
                     </div>
                 </div>
             </section>
